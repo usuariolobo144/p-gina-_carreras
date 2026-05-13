@@ -1,0 +1,354 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Instituto Patria</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #E9D8C8;
+  padding: 15px 30px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo img {
+  width: 50px;
+  margin-right: 10px;
+}
+
+.logo h1 {
+  color: black;
+  margin: 0;
+}
+
+.nav a {
+  color:black;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+/* HERO */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  background:#3b5110;
+  padding: 50px;
+}
+
+.hero-text {
+  max-width: 500px;
+}
+
+.hero h2 {
+  color: black;
+}
+
+.btn {
+  background: #E9D8C8;
+  color: white;
+  padding: 12px 20px;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.hero img {
+  width: 400px;
+  border-radius: 10px;
+}
+
+/* CARRUSEL */
+.carreras {
+  text-align: center;
+  padding: 40px;
+}
+
+.carousel-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.carousel {
+  display: flex;
+  overflow: hidden;
+  width: 100%;
+  scroll-behavior: smooth;
+  padding-right:40px;
+}
+
+.card {
+  min-width: 210px;
+  margin: 10px;
+  padding: 15px;
+  background: #56070c;
+  border-radius: 10px;
+  flex-shrink: 0;
+  text-align: center;
+}
+
+.card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.card h3 {
+  margin-top: 10px;
+  color: white;
+}
+
+.prev, .next {
+  background::#EBEFD6;
+  color: ;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  font-size: 20px;
+  border-radius: 50%;
+}
+
+/* DETALLE */
+.detalle {
+  padding: 50px;
+  background: #B3907A;
+}
+
+.detalle-item {
+  margin-bottom: 20px;
+}
+
+.detalle-item h3 {
+  color:#0b2c5f;
+}
+
+/* FOOTER */
+.footer {
+  background: #283e06;
+  color: black;
+  text-align: center;
+  padding: 20px;
+}
+.video-wrapper video{
+width:100%;
+heigth:300px;
+object-fit:cover;
+margin:auto;
+display:block;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<div class="header">
+  <div class="logo">
+    <img src="D:\_\Desarrollo web\proyecto\imagenes\LOGO.ico">
+    <h1>INSTITUTO PATRIA</h1>
+  </div>
+
+  <div class="nav">
+    <a href="#">Inicio</a>
+    <a href="#detalle-carreras">Carreras</a>
+    <a href="#">contacto</a>
+  </div>
+</div>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-text">
+    <h2>TU FUTURO NUESTRA MISIÓN</h2>
+        -------------------★------------------- 
+    <p>Formamos profesionales competentes con valores y compromiso para transformar su mañana y el mundo.</p
+    <br>
+  </div>
+
+  <div>
+    <img src="D:\_\Desarrollo web\proyecto\imagenes\patria.jpeg">
+  </div>
+</div>
+
+<!-- CARRUSEL -->
+<div class="carreras">
+  <h2>NUESTRAS CARRERAS</h2>
+
+  <div class="carousel-container">
+   
+
+    <div class="carousel" id="carousel">
+
+      <div class="card">
+        <img src="D:\_\Desarrollo web\proyecto\imagenes\administracion de empresas.jpeg"> <h3>Administración de Empresas</h3>
+      </div>
+
+      <div class="card">
+        <img src="D:\_\Desarrollo web\proyecto\imagenes\contaduria y finanzas.jpeg">
+        <h3>Contaduría y Finanzas</h3>
+      </div>
+
+      <div class="card">
+        <img src="D:\_\Desarrollo web\proyecto\imagenes\info.jpeg">
+        <h3>BTP Informática</h3>
+      </div>
+
+      <div class="card">
+        <img src="D:\_\Desarrollo web\proyecto\imagenes\bilingue.jpeg">
+        <h3>Asistente Ejecutivo Bilingüe</h3>
+      </div>
+
+      <div class="card">
+        <img src="D:\_\Desarrollo web\proyecto\imagenes\mecanica automotriz.jpeg">
+        <h3>Mecánica Automotriz</h3>
+      </div>
+
+        <div class="card">
+        <img src="D:\_\Desarrollo web\proyecto\imagenes\huma.jpeg">
+        <h3>Humanidades</h3>
+      </div>
+
+       <div class="card">
+        <img src="D:\_\Desarrollo web\proyecto\imagenes\merca.jpeg">
+        <h3>Mercadotecnia</h3>
+      </div>
+
+
+    </div>
+
+  </div>
+</div>
+
+<!-- SECCIÓN DE BOTONES DE CARRERAS -->
+<div class="seccion-carreras">
+    <h2 class="titulo-seccion">Aprende un poco sobre nuestras carreras</h2>
+    <div class="grid-botones">
+        <a href="D:\_\Desarrollo web\proyecto\carreras\administracion.html" class="btn-carrera">Administración de Empresas</a>
+        <a href="D:\_\Desarrollo web\proyecto\carreras\asistente.html" class="btn-carrera">Asistente Ejecutivo Bilingüe</a>
+       <a href="D:\_\Desarrollo web\proyecto\carreras\informatica.html" class="btn-carrera">Informática</a>
+        <a href="D:\_\Desarrollo web\proyecto\carreras\contaduria.html" class="btn-carrera">Contaduría y Finanzas</a>
+        <a href="D:\_\Desarrollo web\proyecto\carreras\mercadotecnia.html" class="btn-carrera">Mercadotecnia</a>
+        <a href="D:\_\Desarrollo web\proyecto\carreras\humanidades.html" class="btn-carrera">Humanidades</a>
+        <a href="D:\_\Desarrollo web\proyecto\carreras\mecanica.html" class="btn-carrera">Mecánica Automotriz</a>
+    
+    </div>
+</div>
+
+<style>
+    .seccion-carreras { padding: 40px 20px; text-align: center; background:#E9D8C8; } 
+    .titulo-seccion { color:#333; margin-bottom: 30px; font-family: sans-serif; }    
+    
+    .grid-botones {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 15px;
+        justify-content: center;
+        max-width: 1000px;
+        margin: 0 auto;
+    }
+
+    .btn-carrera {
+        background-color:#B3907A;
+        color:white;
+        padding: 15px 25px;
+        text-decoration: none;
+        border-radius: 5px;
+        font-weight: bold;
+        transition: 0.6s;
+        min-width: 200px;
+        display: inline-block;
+    }
+
+    .btn-carrera:hover {
+        background-color:#46220f;
+        transform: translateY(-3px);
+}
+
+</style>
+
+<script>
+function moverCarrusel(direccion) {
+  const carrusel = document.getElementById("carousel");
+  const ancho = 190;
+  posicion += direccion * ancho;
+
+  carrusel.scrollTo({
+    left: posicion,
+    behavior: "smooth"
+  });
+}
+</script>
+</style>
+
+
+
+   
+<section class="video-section">
+           <center>  <h2 style="color:black"> INSTITUTO</h2> </center>
+            <div class="video-wrapper">
+                <video width="100%" height="450" controls>
+    <source src="D:\_\Desarrollo web\proyecto\video\colegio.mp4" type="video/mp4">
+</video>
+
+
+
+    </script>
+<!-- FOOTER -->
+<div class="footer">
+  <p>Instituto Patria - La Lima, Cortés</p>
+</div>
+
+<script>
+let posicion = 0;
+
+function moverCarrusel(direccion) {
+    const carrusel = document.getElementById("carousel");
+    const ancho = 230;
+
+    posicion += direccion * ancho;
+
+    carrusel.scrollTo({
+        left: posicion,
+        behavior: "smooth"
+    });
+}
+
+setInterval(() => {
+    moverCarrusel(1);
+
+    const carrusel = document.getElementById("carousel");
+
+    if (posicion >= carrusel.scrollWidth - carrusel.clientWidth) {
+        posicion = 0;
+
+        carrusel.scrollTo({
+            left: 0,
+            behavior: "smooth"
+        });
+    }
+
+}, 1500);
+</script>
+
+</footer>
+</script>
+
+</body>
+</html>
+
